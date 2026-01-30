@@ -1,4 +1,5 @@
 PROJET ERP - ARCHITECTURE BASE DE DONNEES POSTGRESQL
+
 Auteur : Anouer OUERGHI
 
 1. CONTEXTE DU PROJET
@@ -8,7 +9,7 @@ des données financières (factures, salaires) tout en gérant la sécurité et
 les accès concurrents de manière robuste.
 
 2. ARCHITECTURE DES SCRIPTS (A exécuter dans l'ordre)
-3. 
+   
 La solution est découpée en 5 scripts séquentiels :
 
 - 01_schema.sql : 
@@ -51,5 +52,6 @@ peut pas lire la table 'employee' directement. Il passe par une vue
 4. LIVRABLES SUPPLEMENTAIRES
    
 Une image du diagramme relationnel (ERD.png) est fournie dans le dépôt pour 
+
 
 visualiser les relations entre les 8 tables du projet.
